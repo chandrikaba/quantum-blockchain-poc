@@ -1,0 +1,131 @@
+{
+  "balances": {
+    "UserA_Org1": 860,
+    "UserB_Org2": 1160,
+    "UserC_Org2": 790,
+    "UserD_Org1": 1190
+  },
+  "actionHistory": [
+    {
+      "blockIndex": 1,
+      "txId": "tx-6892",
+      "sender": "UserA_Org1",
+      "receiver": "UserB_Org2",
+      "payload": {
+        "action": "Transfer 150 QTC to UserB"
+      },
+      "timestamp": "2026-04-10T06:15:17.554Z"
+    },
+    {
+      "blockIndex": 2,
+      "txId": "tx-1002",
+      "sender": "UserC_Org2",
+      "receiver": "UserA_Org1",
+      "payload": {
+        "action": "Transfer Asset",
+        "assetId": "AssetY"
+      },
+      "timestamp": "2026-04-10T06:15:20.105Z"
+    },
+    {
+      "blockIndex": 2,
+      "txId": "tx-1003",
+      "sender": "UserD_Org1",
+      "receiver": "UserB_Org2",
+      "payload": {
+        "action": "Update Record",
+        "docId": "Doc123"
+      },
+      "timestamp": "2026-04-10T06:15:20.108Z"
+    },
+    {
+      "blockIndex": 3,
+      "txId": "tx-2183",
+      "sender": "UserC_Org2",
+      "receiver": "UserD_Org1",
+      "payload": {
+        "action": "Transfer 200 QTC to UserD"
+      },
+      "timestamp": "2026-04-10T06:16:35.519Z"
+    }
+  ],
+  "rawLedger": [
+    {
+      "index": 0,
+      "timestamp": 1775801717556,
+      "transactions": [],
+      "previousHash": "0",
+      "hash": "92088180454d5059a5ee816a3713c0dc57bb485828d8461a28355c34349a5582"
+    },
+    {
+      "index": 1,
+      "timestamp": 1775801719571,
+      "transactions": [
+        {
+          "id": "tx-6892",
+          "sender": "UserA_Org1",
+          "receiver": "UserB_Org2",
+          "payload": {
+            "action": "Transfer 150 QTC to UserB"
+          },
+          "timestamp": 1775801717554,
+          "publicKey": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEQGXh5qMMCAhxjWf4vab0BlzGoi+1Kalh\n6V5Ewo4QxTqL7tgWPdn198xdhn2YxjUfa4HuSFhNwHvSCu8gP53T6w==\n-----END PUBLIC KEY-----\n",
+          "signature": "3046022100fd0aa06eacc83ea8adf2a6f932cc83793d08d3c505109987d4112ab9f53444d302210086d67385d45acfe8949b421ba71910f1f207c1bf16366ed7331d9835c2665433"
+        }
+      ],
+      "previousHash": "92088180454d5059a5ee816a3713c0dc57bb485828d8461a28355c34349a5582",
+      "hash": "10c3c1a269226b9361518933d5a315281f59b32a2eaabb2327c317b585285c99"
+    },
+    {
+      "index": 2,
+      "timestamp": 1775801721585,
+      "transactions": [
+        {
+          "id": "tx-1002",
+          "sender": "UserC_Org2",
+          "receiver": "UserA_Org1",
+          "payload": {
+            "action": "Transfer Asset",
+            "assetId": "AssetY"
+          },
+          "timestamp": 1775801720105,
+          "publicKey": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAE62Zh0oMyfSxIIC1Xj+Prbf4TkG3jjDow\nU1nDzPU74MU00U3dtJpTKcReCb4n6kgbiR8PHm/iJTDhr0RYlITtGQ==\n-----END PUBLIC KEY-----\n",
+          "signature": "304402200f5b5608d6d1e9552d239333c106595cffb2f03cea56763eaa1caa8bf77271fa022048efcbdd69d1305ad30000e720848cef2ed0911d282861e0e805191bed5806b1"
+        },
+        {
+          "id": "tx-1003",
+          "sender": "UserD_Org1",
+          "receiver": "UserB_Org2",
+          "payload": {
+            "action": "Update Record",
+            "docId": "Doc123"
+          },
+          "timestamp": 1775801720108,
+          "publicKey": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEdufFBI8QvL8eqwA/rvA1rKYRmtP2uJdg\nWPK5+bTtfO4TSDxsa583xEBZI0HXfn6vT0MgnFUkWQb5yK7b+Db/pQ==\n-----END PUBLIC KEY-----\n",
+          "signature": "30450221009fdae46db1284da26ea264469587119249a0a5f5148a0559ae2c94512c90234602201927369ec183b490b777acf5e5b8374b556ce40ff3f0da8f44628d3119f21e29"
+        }
+      ],
+      "previousHash": "10c3c1a269226b9361518933d5a315281f59b32a2eaabb2327c317b585285c99",
+      "hash": "42e1fc66fb9a866ab3c271e1aca1a35af24bf87508b96f35e8f168b56fccd52c"
+    },
+    {
+      "index": 3,
+      "timestamp": 1775801797528,
+      "transactions": [
+        {
+          "id": "tx-2183",
+          "sender": "UserC_Org2",
+          "receiver": "UserD_Org1",
+          "payload": {
+            "action": "Transfer 200 QTC to UserD"
+          },
+          "timestamp": 1775801795519,
+          "publicKey": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEN1vNuPPlv8nE+f3Ed60xw1NZ66hcI64M\nkCYzTycb0V5PKAd4bRJGnsDawEpXrsJRnYtt0S2FVJencl7TkQ/03A==\n-----END PUBLIC KEY-----\n",
+          "signature": "3045022100de23823c017d30872d3fa8c2ee64886e780f08f591e29cba8a42d90ad7bac97f022007ef5498be8dceaa88f867802917ccf1fb3f0e20dcb84b8ebd702a4a4f2db06a"
+        }
+      ],
+      "previousHash": "42e1fc66fb9a866ab3c271e1aca1a35af24bf87508b96f35e8f168b56fccd52c",
+      "hash": "9ecd654b2d04bf14a44fc93c50247f082d3a977726d649f3fde362afef33d787"
+    }
+  ]
+}

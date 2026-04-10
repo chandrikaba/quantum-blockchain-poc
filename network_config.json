@@ -1,0 +1,9 @@
+{
+    "numPeers": 4,
+    "numOrderers": 1,
+    "transaction": {
+        "sender": "UserC_Org2",
+        "receiver": "UserD_Org1",
+        "asset": "Transfer 200 QTC to UserD"
+    }
+}
